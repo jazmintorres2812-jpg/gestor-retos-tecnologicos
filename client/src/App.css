@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #07132f, #0d1728, #6428c9);
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+.main-container {
+  width: 90%;
+  max-width: 950px;
+  margin: auto;
+}
+
+.header {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  text-align: center;
+  padding: 35px;
+  border-radius: 22px;
+  margin-bottom: 28px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.header p {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+.form-card {
+  background: #f4f4f4;
+  padding: 28px;
+  border-radius: 20px;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-card input,
+.form-card textarea,
+.form-card select {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid #c7c7c7;
+  font-size: 14px;
+}
+
+.form-card textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.form-card button {
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form-card button:hover {
+  opacity: 0.9;
+}
+
+.chat-box {
+  background: white;
+  color: #111827;
+  padding: 25px;
+  border-radius: 20px;
+  margin-bottom: 28px;
+}
+
+.chat-box h2,
+.retos-section h2 {
+  text-align: center;
+}
+
+.chat-message {
+  background: #eef2ff;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  border-left: 5px solid #7c3aed;
+}
+
+.retos-section {
+  margin-top: 20px;
+}
+
+.sin-retos {
+  text-align: center;
+  color: #d1d5db;
+}
+
+.retos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.reto-card {
+  background: white;
+  color: #111827;
+  padding: 24px;
+  border-radius: 18px;
+  border-left: 6px solid #7c3aed;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.reto-card h3 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.reto-card p {
+  line-height: 1.5;
+}
+
+.fecha-registro {
+  font-size: 13px;
+  color: #6b7280;
+}
